@@ -1,0 +1,23 @@
+# Data
+data/
+
+# Logs & checkpoints
+*.log
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Personal files
+thougts.txt
+ssh-keygen -t ed25519 -C "abdirahm4n@gmail.com"
+ssh-keygen -t ed25519 -C "abdirahm4n@gmail.com".pub
