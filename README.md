@@ -2,7 +2,7 @@
 
 Predict calories burned from a workout using **duration (min)** and **average heart rate (bpm)** with a lightweight linear regression model, wrapped in a clean Streamlit app.
 
-> **Status:** Local app working ✅ · Streamlit Cloud deployment pending (link will be added later)
+> **Status:** Local app working ✅ · Streamlit Cloud deployment pending (https://fitness-calorie-predictor.streamlit.app/)
 
 ---
 
