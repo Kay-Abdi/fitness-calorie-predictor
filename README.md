@@ -25,9 +25,7 @@ Dataset: derived from personal Apple Health exports, cleaned and aggregated for 
 ├── notebooks/
 │   └── training.ipynb      # EDA + model training + joblib dump
 ├── data/                  
-│   └── sample.csv
-└── models/                 
-    └── 
+       └── sample.csv
 
 ---
 
@@ -56,4 +54,4 @@ Dataset: derived from personal Apple Health exports, cleaned and aggregated for 
 
 ## Connect
 
-* LinkedIn: <ahttps://www.linkedin.com/in/abdirahman-kayo-abdi/>
+* LinkedIn: https://www.linkedin.com/in/abdirahman-kayo-abdi/
